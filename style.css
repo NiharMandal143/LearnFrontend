@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body { background: #f3f3f3; }
+  
+  /* HEADER */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .header .logo { font-size: 22px; font-weight: bold; }
+  .header nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: black;
+  }
+  .my-account {
+    background: #e02322;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+  }
+  
+  /* TITLE */
+  .page-title {
+    text-align: center;
+    margin-top: 30px;
+  }
+  .page-title h2 { font-size: 28px; }
+  
+  /* MAIN CHECKOUT */
+  .checkout-container {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+  }
+  
+  .checkout-wrapper {
+    width: 70%;
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    gap: 40px;
+  }
+  
+  /* LEFT BOX */
+  .left-box label { display:block; margin-top:15px; font-weight:bold; }
+  
+  .left-box input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    margin-top: 5px;
+  }
+  
+  .promo-row {
+    display: flex;
+    gap: 10px;
+  }
+  .apply-btn {
+    padding: 10px 15px;
+    background: #e02322;
+    color: white;
+    border: none;
+    border-radius: 5px;
+  }
+  
+  .checkbox-row {
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+    gap: 5px;
+  }
+  
+  .secure-btn {
+    width: 100%;
+    margin-top: 20px;
+    background: #e02322;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  .steps {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+  .steps .active { font-weight: bold; }
+  
+  /* RIGHT BOX */
+  .right-box {
+    background: #fafafa;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+  }
+  .plan-row { margin-bottom: 8px; }
+  
+  .total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    margin-top: 10px;
+  }
+  
+  .paypal-logo {
+    width: 120px;
+    margin-top: 20px;
+  }
+  
+  /* FOOTER */
+  .footer {
+    background: #111;
+    color: white;
+    padding: 25px;
+    text-align: center;
+  }
+  .footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 10px;
+  }
+  
+  /* RESPONSIVE */
+  @media (max-width: 1024px) {
+    .checkout-wrapper { width: 90%; }
+  }
+  
+  @media (max-width: 768px) {
+    .checkout-wrapper {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    body { background: white; }
+    .checkout-wrapper { padding: 20px; }
+    input { font-size: 14px; }
+    .secure-btn { font-size: 14px; }
+  }
+  
